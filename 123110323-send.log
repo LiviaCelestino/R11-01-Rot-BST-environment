@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-08-27T08:50:10.441-0300</date>
+  <logger>ANA LIVIA COSTA CELESTINO SANTOS</logger>
+  <level>FINE</level>
+  <message>File 123110323-ANA LIVIA COSTA CELESTINO SANTOS.zip was received. It was sent by ANA LIVIA COSTA CELESTINO SANTOS from IP 192.168.48.228 at 27-08-2025 08*50*10</message>
+</record>
+</log>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-09-05T11:18:30.319-0300</date>
+  <logger>ANA LIVIA COSTA CELESTINO SANTOS</logger>
+  <level>FINE</level>
+  <message>File 123110323-ANA LIVIA COSTA CELESTINO SANTOS.zip was received. It was sent by ANA LIVIA COSTA CELESTINO SANTOS from IP 192.168.1.71 at 05-09-2025 11*18*30</message>
+</record>
